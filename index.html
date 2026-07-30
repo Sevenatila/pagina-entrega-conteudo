@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conteúdos da sua compra | Garrafadas Medicinais</title>
+<style>
+  :root{
+    --green-dark:#0f7a4d;
+    --green-mid:#16a35f;
+    --blue-text:#1c2f52;
+    --card-border:#e7e9ee;
+    --btn-bg:#eef0f3;
+    --btn-bg-hover:#e2e5ea;
+    --notice-bg:#fdf6df;
+    --notice-border:#f3e4ae;
+    --notice-text:#7a5b12;
+  }
+
+  *{box-sizing:border-box;}
+
+  body{
+    margin:0;
+    padding:40px 16px;
+    font-family:'Segoe UI', Roboto, Arial, sans-serif;
+    background:linear-gradient(180deg,#f4f6f9 0%, #eef1f5 100%);
+    display:flex;
+    justify-content:center;
+    min-height:100vh;
+  }
+
+  .card{
+    width:100%;
+    max-width:600px;
+    background:#ffffff;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 10px 35px rgba(20,40,60,0.08);
+    border:1px solid #eceff3;
+  }
+
+  header.hero{
+    background:linear-gradient(135deg,var(--green-mid) 0%, var(--green-dark) 100%);
+    padding:28px 24px;
+    text-align:center;
+    color:#fff;
+  }
+
+  header.hero h1{
+    margin:0 0 6px;
+    font-size:22px;
+    font-weight:700;
+    letter-spacing:.2px;
+  }
+
+  header.hero p{
+    margin:0;
+    font-size:14px;
+    font-weight:600;
+    opacity:.95;
+  }
+
+  .items{
+    padding:22px 20px 6px;
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+  }
+
+  .item{
+    border:1px solid var(--card-border);
+    border-radius:14px;
+    padding:22px 20px 24px;
+    text-align:center;
+    background:#fff;
+    transition:box-shadow .2s ease, transform .2s ease;
+  }
+
+  .item:hover{
+    box-shadow:0 6px 18px rgba(20,40,60,0.08);
+    transform:translateY(-2px);
+  }
+
+  .item .thumb-wrap{
+    width:96px;
+    height:128px;
+    margin:0 auto 14px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:6px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+  }
+
+  .item .thumb-wrap img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+  }
+
+  .item.item--wide .thumb-wrap{
+    width:120px;
+    height:120px;
+    border-radius:8px;
+  }
+
+  .item h2{
+    margin:0 0 16px;
+    font-size:16px;
+    font-weight:700;
+    color:var(--blue-text);
+    line-height:1.3;
+  }
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background:var(--btn-bg);
+    color:var(--blue-text);
+    text-decoration:none;
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:.3px;
+    padding:11px 20px;
+    border-radius:10px;
+    border:none;
+    cursor:pointer;
+    transition:background .2s ease;
+  }
+
+  .btn:hover{
+    background:var(--btn-bg-hover);
+  }
+
+  .btn svg{
+    width:15px;
+    height:15px;
+    flex-shrink:0;
+  }
+
+  .notice{
+    margin:18px 20px 22px;
+    background:var(--notice-bg);
+    border:1px solid var(--notice-border);
+    border-radius:12px;
+    padding:16px 18px;
+    display:flex;
+    gap:12px;
+    align-items:flex-start;
+    color:var(--notice-text);
+    font-size:13px;
+    line-height:1.5;
+  }
+
+  .notice svg{
+    width:20px;
+    height:20px;
+    flex-shrink:0;
+    margin-top:1px;
+  }
+
+  .notice strong{
+    color:#5c440d;
+  }
+
+  @media (max-width:420px){
+    header.hero h1{font-size:19px;}
+    .item{padding:18px 14px 20px;}
+  }
+</style>
+</head>
+<body>
+
+  <div class="card">
+    <header class="hero">
+      <h1>Conteúdos da sua compra</h1>
+      <p>Selecione um item para acessar</p>
+    </header>
+
+    <div class="items">
+
+      <div class="item item--wide">
+        <div class="thumb-wrap">
+          <img src="images/garrafadas-medicinais.png" alt="970 Receitas de Garrafadas Medicinais + Bônus">
+        </div>
+        <h2>970 Receitas de Garrafadas Medicinais + Bônus</h2>
+        <a class="btn" href="https://drive.google.com/drive/folders/1PKxF2SvOFnyryU5ekXHtO4FPA05PorTg?usp=sharing" target="_blank" rel="noopener" data-produto="garrafadas-medicinais">
+          ACESSAR CONTEÚDO
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+
+      <div class="item">
+        <div class="thumb-wrap">
+          <img src="images/50-receitas-afrodisiacas.jpg" alt="50 Receitas Afrodisíacas do Prazer">
+        </div>
+        <h2>50 Receitas Afrodisíacas do Prazer</h2>
+        <a class="btn" href="https://drive.google.com/drive/folders/1A1aHWM0ARL3iYbXjCW927Pt7nTloRKNr?usp=sharing" target="_blank" rel="noopener" data-produto="50-receitas-afrodisiacas">
+          ACESSAR CONTEÚDO
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+
+      <div class="item">
+        <div class="thumb-wrap">
+          <img src="images/70-receitas-detox.jpg" alt="70 Receitas Detox Ultra Secadoras">
+        </div>
+        <h2>70 Receitas Detox Ultra Secadoras</h2>
+        <a class="btn" href="https://drive.google.com/drive/folders/1-lOlW2BO6tvLQk8qkapiQP0MUHf7IPwo?usp=sharing" target="_blank" rel="noopener" data-produto="70-receitas-detox">
+          ACESSAR CONTEÚDO
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+
+      <div class="item">
+        <div class="thumb-wrap">
+          <img src="images/800-cosmeticos-naturais.jpg" alt="800 Receitas de Cosméticos Naturais">
+        </div>
+        <h2>800 Receitas de Cosméticos Naturais</h2>
+        <a class="btn" href="https://drive.google.com/drive/folders/1cv1Ius6pjaimhPE0lLxlU7Q_JUROZv9i?usp=sharing" target="_blank" rel="noopener" data-produto="800-cosmeticos-naturais">
+          ACESSAR CONTEÚDO
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+
+      <div class="item">
+        <div class="thumb-wrap">
+          <img src="images/diga-adeus-acucar.jpg" alt="Diga Adeus ao Açúcar em 7 Dias">
+        </div>
+        <h2>Diga Adeus ao Açúcar em 7 Dias</h2>
+        <a class="btn" href="https://drive.google.com/drive/folders/1HJE7s_yN6CeT-TCRihyM6XjdCw06otGn?usp=sharing" target="_blank" rel="noopener" data-produto="diga-adeus-acucar">
+          ACESSAR CONTEÚDO
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+
+    </div>
+
+    <div class="notice">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="11" x2="12" y2="16"/><circle cx="12" cy="7.5" r="0.6" fill="currentColor" stroke="none"/></svg>
+      <div><strong>Importante:</strong> Os links de acesso também foram enviados para seu email. Guarde-os em um local seguro para acesso futuro.</div>
+    </div>
+  </div>
+
+</body>
+</html>
